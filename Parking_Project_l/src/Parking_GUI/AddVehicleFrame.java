@@ -13,7 +13,7 @@ public class AddVehicleFrame extends JFrame {
     JTextField plateTF, brandTF, countTF;
     JLabel countLabel;
     JComboBox<String> typeCMB;
-    JTextArea msgTA;   // ⭐ MESAJ ALANI
+    JTextArea msgTA;   
 
     public AddVehicleFrame(MainFrame m) {
         mf = m;
